@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos</title>
+        <div class="OverButton">
+            <a href="index.Html" class="BackButton">Back</a>
+         <h1 class="OverText">Videos</h1>
+    </div>
+</head>
+<body>
+
+
+
+<header></header>
+
+
+<main>
+   <div class="Videos">
+       <video controls width="500px" height="300px" class="Video1">
+  <source src="Video/Milk&Oreo.mp4" type="video/mp4">
+</video>
+       <video controls width="500px" height="300px" class="Video2">
+  <source src="Video/Parfurm.mp4" type="video/mp4">
+</video>
+       <video controls width="500px" height="300px" class="Video3">
+  <source src="Video/Key.mp4" type="video/mp4">
+</video>
+    </div>
+
+    <div class="Videos">
+           <video controls width="500px" height="300px" class="Video1">
+  <source src="Video/Voleyball.mp4" type="video/mp4">
+</video>
+       <video controls width="500px" height="300px" class="Video2">
+  <source src="Video/Potion.mp4" type="video/mp4">
+</video>
+           <video controls width="500px" height="300px" class="Video3">
+  <source src="Video/Italy.mp4" type="video/mp4">
+</video>
+    </div>
+
+
+
+
+</main>
+
+
+<footer class="footer">
+    © 2026 Zetroms House. all rights reserved
+</footer>
+</body>
+</html>
+
+
+
+<style>
+
+
+
+.footer{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.OverButton{
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: 80px;
+    border-radius: 10px;
+    padding: 0 40px;
+    background-color: rgba(0, 0, 0, 0.8);
+    box-shadow: 0px 10px 13px -7px #ba05f1, 
+              -3px 10px 10px 22px rgba(0,0,0,0.08);
+}
+
+.OverText{
+    grid-column: 2;
+    text-align: center;
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #7904ff;
+}
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+.Videos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    transition: 2s ease ;
+
+}
+
+html body{
+    background: linear-gradient(90deg,
+    rgba(56, 53, 53, 1) 0%, 
+    rgba(0, 0, 0, 1) 2%,
+    rgba(98, 94, 102, 1) 46%,
+    rgba(0, 0, 0, 1) 78%);
+}
+
+.Video1{
+    margin-right: 100px;
+    box-shadow: 1px 4px 38px 15px #c505ff;
+    transition: 2s ease ;
+    border-radius: 80px;
+}
+
+.Video1:hover{
+    transform: scale(1.2);
+}
+
+
+.Video2{
+    box-shadow: 1px 4px 38px 15px #c505ff;
+    transition: 2s ease ;
+    border-radius: 80px;
+}
+
+.Video2:hover{
+    transform: scale(1.2);
+}
+
+.Video3{
+    box-shadow: 1px 4px 38px 15px #c505ff;
+    margin-left: 100px;
+    transition: 2s ease ;
+    border-radius: 80px;
+}
+
+.Video3:hover{
+    transform: scale(1.2);
+}
+
+.BackButton{
+    display: flex;
+    justify-content: left;
+    align-items: start;
+}
+
+
+@media (max-width: 768px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Header */
+  .OverButton {
+    grid-template-columns: auto;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .BackButton {
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+
+  .OverText {
+    font-size: 32px;
+  }
+
+  /* Video Reihen → Spalte */
+  .Videos {
+    flex-direction: column;
+    margin-top: 40px;
+  }
+
+  /* Alle Videos */
+  .Video1,
+  .Video2,
+  .Video3 {
+    width: 100% !important;
+    height: auto !important;
+    margin: 20px 0 !important;
+    border-radius: 30px;
+  }
+
+  /* Hover auf Handy aus */
+  .Video1:hover,
+  .Video2:hover,
+  .Video3:hover {
+    transform: none;
+  }
+
+  /* Footer */
+  .footer {
+    font-size: 14px;
+    text-align: center;
+    padding: 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
